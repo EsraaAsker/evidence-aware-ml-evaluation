@@ -1,0 +1,10 @@
+raw_label,exercise,official_class,paper_alias,binary_label
+0,Squat,Correct,Correct,Correct
+1,Squat,Squat_WT,Error-1,Wrong
+2,Squat,Squat_FL,Error-2,Wrong
+3,Extension,Correct,Correct,Correct
+4,Extension,Extension_NF,Error-1,Wrong
+5,Extension,Extension_LL,Error-2,Wrong
+6,Gait,Correct,Correct,Correct
+7,Gait,Gait_NF,Error-1,Wrong
+8,Gait,Gait_HA,Error-2,Wrong

@@ -1,0 +1,10 @@
+area,status,artifact,reason
+dataset,verified,deep_data/labels.npy + trial_ids.npy + subjects.npy,deterministic counts from current prepared arrays
+main_baseline_ensemble,verified_as_stored_reference,reference_latest/baseline_B_ensemble_summary.csv; baseline_B_ensemble_outer_predictions.csv,stored five-fold ensemble summary and predictions; use reported metrics with protocol caveat
+main_baseline_fold_metrics,verified,results/binary_representation/exact_binary_baseline_fold.csv,"five fold metrics for stored binary collapse, but not a full per-exercise 3-task baseline"
+error_observability,verified_diagnostic,results/observability/*; results/failure_mechanism/*,diagnostic evidence only; not causal or intrinsic-unobservability proof
+representation_interventions,verified_exploratory,results/binary_representation/representation_summary.csv; results/specialist/metrics.csv,fold-level controlled exploratory results with p-values where stored
+exercise_identification_level1,verified_limited,results/levels/level1_fold_metrics.csv,5-fold metrics available; no confusion matrix artifact
+joint_9class_level3,verified_limited,results/levels/level3_fold_metrics.csv,5-fold metrics available; no confusion matrix artifact
+sensor_reduction,quarantined_not_final,results/sensor_study/,"train_sensor_config.py selects best epoch using outer validation/test loader each epoch (evaluate(model,vl)); held-out fold was used for model selection"
+architecture,verified_as_implementation,train_levels.py; train_multimodal_dl.py,layer specification is explicit; historical baseline package has architecture mismatch note

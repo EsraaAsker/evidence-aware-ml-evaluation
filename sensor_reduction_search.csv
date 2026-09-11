@@ -1,0 +1,3 @@
+search_scope,status,available_artifact,comparable_sensor_count_curve,best_configuration,reported_number,source_csv,notes
+binary_expanded/results and local workspace,not_found,no complete leakage-controlled 1-to-8 sensor sweep,no,no claim,,N/A,Only exploratory two-sensor pair files and univariate sensor rankings were found; they are not a sensor-count curve.
+referenced prior artifacts,not_found,no complete leakage-controlled 1-to-8 sensor sweep,no,no claim,,N/A,The prior paper asset explicitly marked the sensor-count figure unavailable.
