@@ -1,7 +1,11 @@
+import os
 from pathlib import Path
 import numpy as np, pandas as pd, json, shutil
 from scipy.stats import wilcoxon
-ROOT=Path('/home/ubuntu/squat_experiments'); OUT=ROOT/'final_evidence_package'; OUT.mkdir(exist_ok=True)
+ROOT=Path(os.environ.get('SQUAT_ROOT','squat_experiments')).expanduser()
+if not ROOT.exists():
+    raise SystemExit(f'Experiment artifacts not found at {ROOT}. Set SQUAT_ROOT to the directory that holds deep_data/, reference_latest/ and results/.')
+OUT=ROOT/'final_evidence_package'; OUT.mkdir(exist_ok=True)
 # Dataset counts from current prepared arrays.
 raw=np.load(ROOT/'deep_data/labels.npy'); tids=np.load(ROOT/'deep_data/trial_ids.npy',allow_pickle=True); subs=np.load(ROOT/'deep_data/subjects.npy',allow_pickle=True)
 labels={0:('Squat','Correct','Correct'),1:('Squat','Squat_WT','Error-1'),2:('Squat','Squat_FL','Error-2'),3:('Extension','Correct','Correct'),4:('Extension','Extension_NF','Error-1'),5:('Extension','Extension_LL','Error-2'),6:('Gait','Correct','Correct'),7:('Gait','Gait_NF','Error-1'),8:('Gait','Gait_HA','Error-2')}
